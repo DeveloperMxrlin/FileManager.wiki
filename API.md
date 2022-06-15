@@ -101,7 +101,7 @@ Don't forget to add custom Searches (for the valid plugin) and entry creators if
 The already last step of that quite easy method is, adding a Consumer, telling what should happen on closing the inventory.
 For example saving the file, or searching for the plugin the file is from.
 
-**!!!** For being able to save the file, you will have to add a click listener on the items in [Step 3](https://github.com/DeveloperMxrlin/FileManager/wiki/API#step-3) and save it in the Player Data, that you can get in the [Core API](https://github.com/DeveloperMxrlin/FileManager/wiki/API#core-api)
+**!!!** For being able to save the file, you will have to add a click listener on the items in [Step 3](https://github.com/DeveloperMxrlin/FileManager/wiki/API#step-3) and save it in the [Player Data](https://github.com/DeveloperMxrlin/FileManager/wiki/Player-Data), that you can get in the [Core API](https://github.com/DeveloperMxrlin/FileManager/wiki/API#core-api)
 
 ### Step 5
 
