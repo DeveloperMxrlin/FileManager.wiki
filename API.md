@@ -24,7 +24,7 @@ After you have successfully implemented FileManager, implement `mxrlin.file.api.
 
 # Create own FileEditors
 
-## using FileEditorHelper
+## ... using FileEditorHelper
 
 ### Step 1
 
@@ -95,6 +95,31 @@ Example:
 
 When doing your own GUI, I recommend looking at the [wiki of SmartInvs](https://minuskube.gitbook.io/smartinvs/).
 Don't forget to add custom Searches (for the valid plugin) and entry creators if creating a Editor and not just a Watcher.
+
+### Step 4
+
+The already last step of that quite easy method is, adding a Consumer, telling what should happen on closing the inventory.
+For example saving the file, or searching for the plugin the file is from.
+
+**!!!** For being able to save the file, you will have to add a click listener on the items in [Step 3](https://github.com/DeveloperMxrlin/FileManager/wiki/API#step-3) and save it in the Player Data, that you can get in the [Core API](https://github.com/DeveloperMxrlin/FileManager/wiki/API#core-api)
+
+### Step 5
+
+When launching the plugin you will just have to create an instance of your class and execute the method `addFileEditor()`
+
+Example: 
+```
+        FileEditorHelperShowcase helperShowcase = new FileEditorHelperShowcase();
+        helperShowcase.addFileEditor();
+```
+
+## ... using FileEditor
+
+Create a new class and implement the interface `mxrlin.file.inventorys.editor.file.FileEditor`.
+
+I recommend using this method only if you already have knowledge with SmartInvs, as you will have to create an entire Inventory from zero.
+
+
 
 
 
